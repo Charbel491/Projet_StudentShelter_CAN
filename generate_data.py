@@ -10,8 +10,8 @@ fake = Faker('fr_FR') # Pour avoir des noms francophones/marocains simulés
 
 def generate_students(n=100):
     data = []
-    universities = ['ENSAM', 'UM6P', 'UIR', 'FST', 'ENCG']
-    hobbies_list = ['Football', 'Lecture', 'Gaming', 'Musique', 'Cuisine', 'Voyage', 'Calme']
+    universities = ['ENSAM Meknès', 'UM6P', 'UIR', 'ENSIAS', 'ENCG', 'INPT', 'ENSAM Casablanca']
+    hobbies_list = ['Football', 'Lecture', 'Gaming', 'Musique', 'Cuisine', 'Voyage', 'Calme', 'Echecs', 'Basketball']
     
     for _ in range(n):
         student = {
@@ -19,17 +19,17 @@ def generate_students(n=100):
             'name': fake.name(),
             'age': random.randint(18, 26),
             'university': random.choice(universities),
-            'budget_max': random.randint(1500, 4000), # En Dirhams
+            'budget_max': random.randint(1000, 2500), # En Dirhams
             'description': f"Je suis étudiant en {fake.job()}. J'aime {random.choice(hobbies_list)}.",
             'preferences': random.choice(['Calme', 'Animé', 'Non-fumeur']),
-            'nationality': random.choice(['Sénégalais', 'Ivoirien', 'Marocain', 'Camerounais', 'Français'])
+            'nationality': random.choice(['Sénégalais', 'Ivoirien', 'Marocain', 'Camerounais', 'Français', 'Togolais', 'Burkinabé', 'Malien', 'Béninois', 'Guinéen','Nigérien']),
         }
         data.append(student)
     return pd.DataFrame(data)
 
 def generate_hosts(n=50):
     data = []
-    quartiers_casa = ['Maarif', 'Sidi Bernoussi', 'Hay Mohammadi', 'Bourgogne', 'Oulfa']
+    quartiers_casa = ['Maarif', 'Sidi Bernoussi', 'Hay Mohammadi', 'Bourgogne', 'Oulfa', 'Oasis', 'Ain Sebaa', 'Anfa', 'Sidi Moumen', 'Derb Sultan']
     
     for _ in range(n):
         quartier = random.choice(quartiers_casa)
@@ -44,7 +44,7 @@ def generate_hosts(n=50):
             'host_name': fake.name(),
             'quartier': quartier,
             'distance_stade_km': round(dist_stade, 2),
-            'price_per_night': round(price_inflation, 0),
+            'price_per_month': round(price_inflation, 0),
             'amenities': random.choice(['Wifi, Cuisine', 'Wifi', 'TV, AC', 'Basic']),
             'vibes': random.choice(['Familial', 'Jeune', 'Fanzone à proximité', 'Calme']),
             'lat': 33.5731 + random.uniform(-0.05, 0.05), # Coord approx Casa
@@ -55,7 +55,7 @@ def generate_hosts(n=50):
 
 if __name__ == "__main__":
     df_students = generate_students(100)
-    df_hosts = generate_hosts(50)
+    df_hosts = generate_hosts(25)
     df_students.to_csv('data/students.csv', index=False)
     df_hosts.to_csv('data/hosts.csv', index=False)
     print("Données générées avec succès !")

@@ -1,0 +1,101 @@
+id,name,age,university,budget_max,description,preferences,nationality
+19aa398b-9b76-4057-bfcf-956deee696e1,Robert Delahaye,26,UM6P,1693,Je suis étudiant en professeur de musique et de danse. J'aime Gaming.,Animé,Burkinabé
+bfd909cd-944a-4e9d-b597-a251fe8a2b9e,Dominique Petit,19,UM6P,1176,Je suis étudiant en administrateur de base de données. J'aime Musique.,Calme,Camerounais
+525b58c4-625d-4e04-b04e-1dee53749dcd,Caroline Rousseau,20,ENSAM Casablanca,1535,Je suis étudiant en vendeur en magasin. J'aime Echecs.,Non-fumeur,Malien
+9d5de01a-6f30-4368-a94e-9e3b96b0ed11,Anouk du Rémy,23,ENSAM Casablanca,1733,Je suis étudiant en géographe. J'aime Echecs.,Non-fumeur,Malien
+6ac1856a-6ab2-48e0-8110-13ba3e856f14,Denis Le Sauvage,25,ENSAM Meknès,1487,Je suis étudiant en maréchal-ferrant. J'aime Musique.,Animé,Ivoirien
+b4ba6fcf-a03e-4a36-9e6c-88a216246ea2,Philippine Joseph,21,ENSIAS,1076,Je suis étudiant en orthoprothésiste. J'aime Cuisine.,Non-fumeur,Togolais
+cbf14bc3-f66f-428c-98cf-f49a42056d3d,Alain Millet,20,ENSAM Meknès,2334,Je suis étudiant en éducateur canin canine. J'aime Voyage.,Animé,Togolais
+7767a445-a58f-4022-8965-c5d04cd38aeb,Victoire Royer de Guilbert,22,ENSIAS,1053,Je suis étudiant en miroitier. J'aime Musique.,Calme,Ivoirien
+ab25f612-0a96-4d01-8d8f-b7d342569151,Maurice Fischer,20,ENSAM Meknès,1950,Je suis étudiant en ingénieur technico-commercial technico-commerciale en informatique. J'aime Cuisine.,Calme,Nigérien
+5a51610c-dc9c-4d2a-abdd-30c06431b5c7,Célina Riou-Michel,18,ENSAM Meknès,1087,Je suis étudiant en vendeur en micro-informatique et multimédia. J'aime Calme.,Animé,Togolais
+52429b69-b4ae-48e7-b1fe-7b28119ef812,Gabriel Weber,24,ENSAM Casablanca,1378,Je suis étudiant en courtier. J'aime Gaming.,Calme,Marocain
+4fca3274-e28d-447b-8ac6-dbc4c455aed4,Hélène Masse,18,ENSAM Casablanca,1239,Je suis étudiant en modiste. J'aime Calme.,Non-fumeur,Nigérien
+2c8df1c1-d901-480d-84f9-086a6d048de1,Alice Navarro,22,ENSIAS,1341,Je suis étudiant en courtier. J'aime Cuisine.,Calme,Malien
+95e09cdf-3c9d-4d42-9708-7b647cb5a3e5,Christiane Lebreton,24,ENSIAS,1963,Je suis étudiant en chef de publicité. J'aime Basketball.,Animé,Béninois
+ece69a6c-a92f-4b2a-a4f7-a2b917a66c66,Élise Allain,25,UIR,1299,Je suis étudiant en pharmacien dans l'industrie. J'aime Echecs.,Non-fumeur,Béninois
+09a4f4d1-4b9c-49d7-9ed5-d31f8ae5e6d0,Claudine Vallée,21,UIR,2179,Je suis étudiant en critique d'art. J'aime Echecs.,Non-fumeur,Malien
+0e1701f6-66f0-406d-87e6-b24c47b6908d,Luce-Philippine Rolland,18,ENSAM Casablanca,2226,Je suis étudiant en ingénieur brevets. J'aime Cuisine.,Non-fumeur,Camerounais
+0ecf36e0-2a3b-4600-9a8f-15e7c8e91dcf,Augustin Ruiz,20,ENCG,1566,Je suis étudiant en rédacteur en chef. J'aime Musique.,Animé,Malien
+eb514c12-2453-4b16-aeb8-7b3de99de402,Cécile Morel Le Thierry,21,INPT,1558,Je suis étudiant en sculpteur sur bois. J'aime Gaming.,Calme,Malien
+50d006f4-e7d0-48c3-bdf3-bd0e9976b083,Élise Pruvost de la Laporte,23,ENSIAS,1355,Je suis étudiant en éducateur sportif sportive des activités aquatiques et de la natation. J'aime Echecs.,Animé,Guinéen
+dba7372e-a600-4613-8bab-0f9497364d30,Rémy Voisin,19,ENSAM Meknès,1277,Je suis étudiant en juge des enfants. J'aime Basketball.,Animé,Camerounais
+1dec5d66-d341-48ba-931b-afa6f34f7b29,Hortense Gauthier,25,UM6P,2156,Je suis étudiant en agenceur de cuisines et salles de bains. J'aime Gaming.,Non-fumeur,Marocain
+da0dc81a-01a9-436b-a927-1e8b086ce01f,Augustin Guillet,20,INPT,1036,Je suis étudiant en employé d'élevage. J'aime Gaming.,Animé,Marocain
+33ad9782-5843-49cf-a4f1-5778962553dd,Théodore Bousquet,19,ENSIAS,1106,Je suis étudiant en art-thérapeute. J'aime Musique.,Animé,Guinéen
+75afa354-982f-4981-a0ab-65228e56df4d,Gabrielle Petit,24,INPT,1249,Je suis étudiant en technicien de contrôle. J'aime Football.,Animé,Béninois
+f88c0e6d-5d22-41c2-be75-d6409c9dd5ac,Camille Barre,20,INPT,1269,Je suis étudiant en électricien installateur installatrice. J'aime Gaming.,Non-fumeur,Ivoirien
+ee722fec-1c7d-4a7f-bbde-729341f2e3fb,Honoré Lejeune,19,INPT,2441,Je suis étudiant en salesman. J'aime Football.,Animé,Camerounais
+907bad4d-fd67-4e26-98ad-1dab978ee0f5,Laure Rivière,21,ENSAM Casablanca,2110,Je suis étudiant en ergonome. J'aime Cuisine.,Non-fumeur,Togolais
+dd23a17c-3e2c-43c4-a632-0413cbdb819a,Stéphanie Paris,20,INPT,1261,Je suis étudiant en conducteur de travaux. J'aime Voyage.,Calme,Sénégalais
+e59959b5-ee28-4f98-b7da-3a0973ecc0e9,Édouard François Le Godard,19,INPT,1596,Je suis étudiant en gestionnaire actif/passif. J'aime Echecs.,Non-fumeur,Camerounais
+494b82d4-6113-46b6-89f7-a4f85eae7cc4,Adrienne-Michèle Clément,22,ENSAM Meknès,2398,Je suis étudiant en cadreur. J'aime Football.,Calme,Français
+aa9a7e8a-32b2-4092-b819-8f6631e2f6c6,Lucie Lebrun Le Louis,24,ENCG,1874,Je suis étudiant en responsable assurance qualité. J'aime Football.,Non-fumeur,Béninois
+37d0100b-8b0d-4591-892b-bc409806926a,Margaret Marchand-Masse,20,ENSAM Casablanca,1386,Je suis étudiant en responsable de la promotion des ventes. J'aime Musique.,Animé,Camerounais
+f5a71f21-db38-4a87-b85d-eb092703485d,Virginie Gillet,24,ENCG,1260,Je suis étudiant en commercial à bord des trains. J'aime Football.,Animé,Béninois
+48a4ee64-8988-4308-9f40-4a67baac28ff,Christophe Alves,21,ENSIAS,2043,Je suis étudiant en matelot à la pêche. J'aime Cuisine.,Calme,Nigérien
+dd99b1c9-3534-4f7a-b4be-b52a3226f766,Michel Camus de Faivre,21,ENSAM Casablanca,1247,Je suis étudiant en consignataire de navire. J'aime Cuisine.,Calme,Togolais
+4cb7ce79-01ae-4c25-af1b-63c9a662a9cc,Jules Pinto-Hardy,18,UM6P,1471,Je suis étudiant en staffeur-ornemaniste. J'aime Voyage.,Animé,Guinéen
+dced9f5f-3069-439d-9fba-f6977f21c4e4,Nath Fouquet,18,ENSIAS,2081,Je suis étudiant en paysagiste. J'aime Gaming.,Animé,Togolais
+21303a10-cce4-42b9-9747-9195d1114532,Margot-Luce Baudry,25,UIR,1613,Je suis étudiant en aide-chimiste. J'aime Gaming.,Animé,Togolais
+1a31e4e5-99f5-474a-b4bb-8bf377bf2bd6,Cécile Fouquet,26,ENSAM Casablanca,1442,Je suis étudiant en sociologue. J'aime Voyage.,Non-fumeur,Camerounais
+b71727fd-eaad-45f7-a539-969086e5d137,Maryse Dupré,23,UIR,1980,Je suis étudiant en administrateur de spectacle. J'aime Lecture.,Animé,Français
+0af34a40-88ef-470f-b042-024a97ae0cea,Célina Fournier,23,ENSAM Casablanca,1264,Je suis étudiant en ingénieur électricien. J'aime Cuisine.,Non-fumeur,Béninois
+9a9f1062-b787-4a1c-aaba-c4a83561b52c,Denis Marchand,20,ENSIAS,1914,Je suis étudiant en ingénieur support. J'aime Lecture.,Calme,Français
+6f9c1679-2d48-471e-baa7-8ee18cdc027f,Étienne Maury,20,ENCG,2345,Je suis étudiant en projectionniste. J'aime Echecs.,Non-fumeur,Burkinabé
+6aed601e-06d9-4ab5-8195-962857875fae,Guy Munoz,24,UIR,1876,Je suis étudiant en hôte d'accueil. J'aime Lecture.,Calme,Guinéen
+c0da293b-f902-4dda-8c91-f09097cad3a2,Jérôme Bernard,24,ENCG,1311,Je suis étudiant en responsable de la collecte des déchets ménagers. J'aime Musique.,Non-fumeur,Togolais
+d073ed92-0008-4acd-8b27-692f3c84cd9f,Marthe-Victoire Boulanger,21,INPT,1522,Je suis étudiant en technicien d'exploitation du réseau gaz. J'aime Voyage.,Non-fumeur,Marocain
+a9c69afd-25c5-44e6-b368-d76c6fba02d5,Hugues Leroy,19,ENSIAS,2170,Je suis étudiant en scripte. J'aime Musique.,Calme,Sénégalais
+b0aebe51-cf4a-420b-a3bc-cf2fa3000fea,Agnès Weiss-Evrard,23,ENSAM Meknès,1171,Je suis étudiant en podo-orthésiste. J'aime Musique.,Non-fumeur,Français
+13996c6e-bf59-4eb7-a940-799eda9df0ad,Aurore Mary de la Teixeira,18,UM6P,1749,Je suis étudiant en conseiller pénitentiaire d'insertion et de probation. J'aime Voyage.,Calme,Sénégalais
+d1eb4b84-1af0-4e37-bcbb-bf294eb632d8,Thérèse du Lebon,24,ENCG,2286,Je suis étudiant en ingénieur textile. J'aime Calme.,Animé,Français
+689677d1-5dcd-44c5-9101-3e4d9a2b400f,Joséphine-Camille Raynaud,25,ENSIAS,1573,Je suis étudiant en opérateur de raffinerie. J'aime Basketball.,Calme,Béninois
+b4143e15-d41f-4cb7-bfbe-79835b3d9518,Timothée Pires,26,ENCG,1308,Je suis étudiant en technicien forestier forestière. J'aime Calme.,Non-fumeur,Burkinabé
+badd6147-121f-45d0-95d8-953ae9128f08,Hortense Peltier,19,UM6P,1079,Je suis étudiant en inséminateur. J'aime Gaming.,Non-fumeur,Ivoirien
+44b7e165-1f15-42da-a13a-192331842fa7,Isabelle Baron,24,ENSIAS,2013,Je suis étudiant en conducteur de métro. J'aime Musique.,Animé,Marocain
+d3bd9890-fc6b-4145-926b-363289c0cc7f,Alexandria Ramos du Michel,26,UM6P,2075,Je suis étudiant en vendeur en magasin. J'aime Musique.,Non-fumeur,Marocain
+10ba9950-1581-4796-bc21-8e9ecd4d9d1c,Stéphane de Alves,23,UM6P,1330,Je suis étudiant en ingénieur technico-commercial technico-commerciale. J'aime Cuisine.,Animé,Nigérien
+f7dcc8d6-e711-4491-950e-25201c6e3f04,Robert Schneider,22,ENSIAS,1496,Je suis étudiant en ascensoriste. J'aime Echecs.,Calme,Ivoirien
+f23e0b03-6269-461b-b044-f8dda5451e8f,Thierry Grondin-Rolland,21,UM6P,2096,Je suis étudiant en ingénieur brevets. J'aime Echecs.,Calme,Malien
+cdaf31d0-d27a-4cd6-89a0-c9a23dac4fee,Marcel Da Costa,24,ENSAM Meknès,1779,Je suis étudiant en agent de propreté urbaine. J'aime Calme.,Calme,Togolais
+5f2af1e9-7f43-4c42-be90-d439e31d83a0,Étienne Da Silva-Gaudin,19,UIR,2458,Je suis étudiant en ingénieur électronicien électronicienne. J'aime Cuisine.,Animé,Français
+704bacf9-49c8-417a-9a37-644a794c2454,Marcel Weiss,18,UM6P,1540,Je suis étudiant en mandataire judiciaire. J'aime Football.,Calme,Burkinabé
+c41ed940-6657-4ccd-af40-2c41f9510abc,Gilbert Pinto,21,ENCG,2339,Je suis étudiant en musicien. J'aime Echecs.,Calme,Sénégalais
+079f88f8-1aab-4ad6-89cc-fdadefa44212,Guy Bouvet,24,ENSAM Meknès,1133,Je suis étudiant en grutier. J'aime Musique.,Animé,Burkinabé
+00a43ee7-ad5a-4ddf-bc8a-e7bf0e0e8458,Diane Tanguy,24,INPT,1179,Je suis étudiant en vendeur en magasin. J'aime Gaming.,Non-fumeur,Guinéen
+f332f868-134f-4c4f-a6e4-845d9a125791,Valentine Fleury,18,UM6P,1606,Je suis étudiant en responsable du service après-vente. J'aime Cuisine.,Animé,Togolais
+ba7c846a-1fd2-4ca3-bce9-67dd9873cf2e,Nicolas Mercier Le Auger,21,UM6P,2310,Je suis étudiant en ingénieur production en mécanique. J'aime Musique.,Non-fumeur,Togolais
+6cb909de-fd84-4b97-9223-32bfe01acff9,Daniel Schneider,20,ENSIAS,1787,Je suis étudiant en technicien réalisateur réalisatrice radio. J'aime Basketball.,Calme,Ivoirien
+3d809cc0-a942-4777-a60a-4f2224e84a49,Jean Thomas de la Hamel,19,ENSIAS,1030,Je suis étudiant en ingénieur d'application. J'aime Musique.,Non-fumeur,Togolais
+e33f7109-c995-4a9d-a4c7-f2ec785b4716,Timothée Lévy,25,ENSAM Casablanca,2219,Je suis étudiant en technicien électrotechnicien électrotechnicienne. J'aime Basketball.,Calme,Togolais
+81dfacd3-3199-44f7-8da2-bc36b11694ea,Jeannine du Techer,21,ENSAM Meknès,2110,Je suis étudiant en responsable de laboratoire de contrôle en chimie. J'aime Lecture.,Animé,Nigérien
+02506b73-3134-401f-9c0f-aa464134445c,Juliette Gay,18,ENSAM Casablanca,1217,Je suis étudiant en inséminateur. J'aime Voyage.,Calme,Sénégalais
+1c4dcfac-d6d5-4416-b9fe-923f575fa5f4,Emmanuel de la Guérin,22,ENCG,2337,Je suis étudiant en sommelier. J'aime Basketball.,Calme,Sénégalais
+c6e0a5d6-5763-4811-87c6-192973d1254b,Gilbert Moreau-Delannoy,19,UM6P,1519,Je suis étudiant en agent de sécurité. J'aime Voyage.,Non-fumeur,Béninois
+c13f3e65-cadd-4bca-a956-ce7d4f77881a,Madeleine Lagarde,23,ENSAM Meknès,2225,Je suis étudiant en technicien en optique de précision. J'aime Basketball.,Calme,Ivoirien
+0132b942-c509-461c-a1c3-19589020f089,Alphonse Paris,20,ENSIAS,2200,Je suis étudiant en déclarant en douane. J'aime Basketball.,Animé,Ivoirien
+a5806847-7c00-4250-8667-2b0c355a4e8b,Honoré Weber de la Lemonnier,24,ENSAM Meknès,1419,Je suis étudiant en employé de pressing. J'aime Lecture.,Animé,Béninois
+394baeab-e479-48df-b82c-bce810845e39,Anne Leduc,22,ENSAM Meknès,1707,Je suis étudiant en chef de projet biodiversité. J'aime Calme.,Animé,Malien
+0e7711c0-81ef-45ab-835d-dc1a1f3a0e88,Anastasie Guillot-Grégoire,24,UIR,1457,Je suis étudiant en conseiller d'élevage. J'aime Voyage.,Animé,Togolais
+bfce3255-5c66-4456-9cc4-882e6e5392a8,Paul Renaud,19,ENSAM Meknès,1140,Je suis étudiant en ingénieur analyste de l'air. J'aime Calme.,Calme,Camerounais
+7cf82b0a-a01f-4e60-a522-3c9b18147df2,Anastasie Regnier,26,UM6P,1038,Je suis étudiant en guide de haute montagne. J'aime Lecture.,Non-fumeur,Burkinabé
+72c579b3-a882-4445-bb61-393c71e2e0cf,Margot Clément,22,UM6P,1124,Je suis étudiant en prothésiste dentaire. J'aime Musique.,Calme,Togolais
+7ffb0837-253e-49b2-8d4e-10b04571c5c5,Hortense Courtois,22,UIR,1032,Je suis étudiant en chargé de pharmacovigilance. J'aime Basketball.,Calme,Marocain
+0b86fada-eb07-4798-8818-0cf9e33724ef,Michel-René Delahaye,19,INPT,1835,Je suis étudiant en mandataire judiciaire. J'aime Lecture.,Calme,Nigérien
+a085c9fb-0077-4a91-ba87-1e0d037cc154,Claude Foucher de la Pinto,22,UIR,1134,Je suis étudiant en web-ergonome. J'aime Echecs.,Calme,Malien
+403a244f-d212-46e8-8a75-75eb24f7e6ab,Michèle Marques,20,UIR,2312,Je suis étudiant en pédologue. J'aime Lecture.,Calme,Togolais
+1d0f507e-af50-4379-9cbd-cb05f07390cc,Théodore Munoz-Dupré,22,UIR,1897,Je suis étudiant en agronome. J'aime Basketball.,Animé,Sénégalais
+43636c92-0801-450e-b853-51867ae99b29,Matthieu Delattre,21,ENSAM Casablanca,1881,Je suis étudiant en chef de chantier. J'aime Lecture.,Non-fumeur,Guinéen
+0cc90854-b5ea-4a94-af52-e1d1d5eb595f,David de Millet,26,ENSIAS,1406,"Je suis étudiant en ingénieur fluides, énergies, réseaux, environnement. J'aime Cuisine.",Calme,Malien
+028bb146-f804-4bbd-a0ce-d0ebfacc46f6,Anastasie Georges,19,ENSAM Casablanca,2496,Je suis étudiant en ingénieur combustion et brûleurs. J'aime Lecture.,Calme,Camerounais
+0d861400-5236-47a3-94ae-09f2d8e39615,Aimée Laine,26,ENSIAS,1543,Je suis étudiant en conducteur de travaux  agricoles. J'aime Lecture.,Non-fumeur,Français
+52366f3c-a782-4547-90f5-af13620db914,Colette Grenier,25,UIR,1495,Je suis étudiant en chef des ventes. J'aime Musique.,Animé,Français
+57e3aa05-8e47-4fd9-b919-08a4d6141960,Théodore Lamy,21,ENCG,1821,Je suis étudiant en vendeur conseil caviste. J'aime Voyage.,Calme,Malien
+31cabe28-f318-4d4a-b18e-bb962e3f84d1,Alexandre Devaux-Morin,18,ENCG,2101,Je suis étudiant en chef d'exploitation des remontées mécaniques. J'aime Basketball.,Non-fumeur,Burkinabé
+51926360-76ab-4437-85d9-1dbabfd31b61,Roland Descamps-Bodin,22,UIR,2496,Je suis étudiant en sommelier. J'aime Cuisine.,Non-fumeur,Marocain
+aa12cb82-abe8-4958-b78a-70ff61b2c0bd,Joseph Legendre,21,UIR,1565,Je suis étudiant en gérant de portefeuille. J'aime Basketball.,Non-fumeur,Nigérien
+344c659c-77c8-452e-ac49-719c07ecec2a,Gilles Robert de Bousquet,24,ENSAM Casablanca,2211,Je suis étudiant en responsable de laboratoire de recherche. J'aime Voyage.,Non-fumeur,Français
+4ccadd74-2595-4c56-aabe-78aa8c1bec00,Jules Prévost,19,UIR,1537,Je suis étudiant en conseiller en voyages. J'aime Gaming.,Non-fumeur,Burkinabé
+62f55e7d-179c-41dd-887c-14205f036c0e,Édith Roy du Baudry,24,ENSAM Casablanca,1718,Je suis étudiant en volcanologue. J'aime Cuisine.,Calme,Togolais
+2d4e35a5-4d25-4d2c-8b99-6140881727ce,Franck Joly,20,ENSAM Casablanca,1670,Je suis étudiant en façonnier des industries graphiques. J'aime Cuisine.,Calme,Béninois

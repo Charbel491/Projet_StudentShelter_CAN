@@ -1,0 +1,6 @@
+streamlit
+faker
+scikit-learn
+plotly
+pandas
+fpdf
