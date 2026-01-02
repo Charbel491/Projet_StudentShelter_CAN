@@ -1,0 +1,55 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Environnement Virtuel (TRES IMPORTANT) ---
+# Ces dossiers contiennent des milliers de fichiers de librairies
+# On ne les versionne jamais, on utilise requirements.txt à la place.
+venv/
+.venv/
+env/
+.env/
+venv.bak/
+
+# --- Streamlit ---
+# Ignore les secrets (mots de passe API) mais garde la config
+.streamlit/secrets.toml
+
+# --- IDE & OS (Configuration éditeur) ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Données & Fichiers Générés ---
+# Pour un projet propre, on ne met généralement pas les CSV générés
+# Sauf si tu veux que ton déploiement Streamlit Cloud les lise directement
+# sans relancer le script de génération.
+# Décommente la ligne ci-dessous si tu veux ignorer les CSV :
+# data/*.csv
+
+# Ignore les PDF générés par tes tests de contrats
+*.pdf
+
+# --- Notebooks (Optionnel) ---
+# Si tu as des dossiers de checkpoints Jupyter
+.ipynb_checkpoints

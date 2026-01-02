@@ -1,0 +1,16 @@
+StudentShelter_CAN/
+│
+├── app.py                 # Le point d'entrée de l'application Streamlit
+├── generate_data.py       # Script pour créer les données synthétiques
+├── requirements.txt       # Liste des dépendances
+├── assets/                # Logos, images
+│
+├── modules/
+│   ├── __init__.py
+│   ├── matching_engine.py # Ton algo d'IA
+│   ├── contract_gen.py    # (Bonus) Générateur de PDF pour le bail
+│   └── ui.py              # Fonctions d'affichage
+│
+└── data/                  # Dossier où seront stockés les CSV générés
+    ├── students.csv
+    └── hosts.csv
