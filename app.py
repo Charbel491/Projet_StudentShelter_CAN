@@ -92,7 +92,7 @@ if st.sidebar.button("🔍 Trouver mon logement"):
                     st.progress(int(row['match_score']), text=f"Match IA : {row['match_score']}%")
                 
                 with col2:
-                    st.metric(label="Prix / Nuit", value=f"{int(row['price_per_month'])} DH")
+                    st.metric(label="Prix / Mois", value=f"{int(row['price_per_month'])} DH")
                     
                     # Bouton unique pour chaque logement
                     if st.button(f"📄 Générer Bail", key=f"btn_{index}"):
@@ -123,5 +123,5 @@ else:
     # Affichage de quelques stats pour décorer
     c1, c2, c3 = st.columns(3)
     c1.metric("Logements disponibles", len(df_hosts))
-    c2.metric("Prix moyen / nuit", f"{int(df_hosts['price_per_month'].mean())} DH")
+    c2.metric("Prix moyen / Mois", f"{int(df_hosts['price_per_month'].mean())} DH")
     c3.metric("Fanzones actives", "5")
